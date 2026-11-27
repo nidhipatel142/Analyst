@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nidhi Kirankumar Patel, MPH — Public Health Policy Analysis</title>
+<meta name="description" content="Physician and Johns Hopkins MPH. Public health policy analysis, program implementation, evidence synthesis and health literacy.">
+<style>
+  :root{--serif:ui-serif,Georgia,'Iowan Old Style','Times New Roman',serif;--ink:#101d33;--ink-2:#3b4a63;--muted:#5d6b86;--accent:#27405a;--accent-2:#3a5fa0;--line:#e2e7ef;--bg:#ffffff;--bg-2:#f6f8fb;--bg-3:#eef1f8;--surface:#ffffff;--navbg:rgba(255,255,255,.94);--edge:#c9d4e5;--band:#27405a;--head:#fbfcfe;}
+  @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#e6ecf6;--ink-2:#bcc8dc;--muted:#93a2bd;--accent:#cfe0f7;--accent-2:#8fb2ee;--line:#273650;--bg:#0e1626;--bg-2:#121c30;--bg-3:#1a2740;--surface:#152138;--navbg:rgba(14,22,38,.94);--edge:#34486b;--band:#1c2f4a;--head:#111b2e;color-scheme:dark}}
+  :root[data-theme="dark"]{--ink:#e6ecf6;--ink-2:#bcc8dc;--muted:#93a2bd;--accent:#cfe0f7;--accent-2:#8fb2ee;--line:#273650;--bg:#0e1626;--bg-2:#121c30;--bg-3:#1a2740;--surface:#152138;--navbg:rgba(14,22,38,.94);--edge:#34486b;--band:#1c2f4a;--head:#111b2e;color-scheme:dark}
+  *{box-sizing:border-box}
+  body,h1,h2,h3,p,ul{margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.62;font-size:16px;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
+
+  nav{position:sticky;top:0;z-index:50;background:var(--navbg);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+  .brand{font-weight:700;color:var(--accent);font-size:14.5px;white-space:nowrap}
+  .navlinks{display:flex;gap:20px;flex-wrap:wrap}
+  .navlinks a{color:var(--ink-2);text-decoration:none;font-size:13.5px;font-weight:500}
+  .navlinks a:hover{color:var(--accent-2)}
+  .navlinks a.on{color:var(--accent-2);font-weight:700}
+  @media(max-width:820px){.navlinks{display:none}}
+
+  header{background:linear-gradient(168deg,var(--head),var(--bg-3));border-bottom:1px solid var(--line);padding:72px 0 58px}
+  .eyebrow{font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-2);margin-bottom:15px}
+  h1{font-family:var(--serif);font-size:clamp(30px,5vw,46px);line-height:1.1;letter-spacing:-.022em;font-weight:600;color:var(--accent);margin-bottom:9px}
+  .creds{font-size:clamp(15px,2vw,17.5px);color:var(--ink-2);font-weight:600;margin-bottom:19px}
+  .lede{font-size:clamp(15.5px,2vw,18px);color:var(--ink-2);max-width:72ch;margin-bottom:24px}
+  .lede strong{color:var(--ink);font-weight:650}
+  .meta{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:24px}
+  .chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 15px;font-size:13.4px;color:var(--ink-2);font-weight:550}
+  .chip b{color:var(--accent);font-weight:700}
+  .cta{display:flex;flex-wrap:wrap;gap:11px}
+  .btn{display:inline-block;padding:12px 24px;border-radius:8px;font-size:14.5px;font-weight:600;text-decoration:none;transition:.16s;letter-spacing:.005em}
+  .btn-p{background:var(--accent);color:var(--bg)} .btn-p:hover{background:var(--accent-2)}
+  .btn-s{background:var(--surface);color:var(--accent);border:1px solid var(--edge)} .btn-s:hover{border-color:var(--accent-2);color:var(--accent-2)}
+
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  .alt{background:var(--bg-2)}
+  h2{font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent-2);margin-bottom:11px}
+  .h2sub{font-family:var(--serif);font-size:clamp(21px,3vw,28px);font-weight:600;letter-spacing:-.017em;color:var(--accent);margin-bottom:26px;line-height:1.25}
+  .intro{font-size:16px;color:var(--ink-2);max-width:74ch;margin-bottom:26px}
+  .intro strong{color:var(--ink);font-weight:650}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:17px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(16,29,51,.04),0 8px 22px -14px rgba(16,29,51,.16)}
+  .card .num{font-size:11.5px;font-weight:700;letter-spacing:.1em;color:var(--accent-2);margin-bottom:8px}
+  .card h3{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--accent);line-height:1.28;margin-bottom:11px;letter-spacing:-.012em}
+  .card p{font-size:14.6px;color:var(--ink-2);margin-bottom:13px;flex-grow:1}
+  .result{background:var(--bg-3);border-radius:8px;padding:12px 15px;font-size:13.6px;color:var(--ink);margin-bottom:13px;font-weight:550;line-height:1.5}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag-s{background:var(--bg-2);border:1px solid var(--line);color:var(--muted);font-size:12px;padding:3px 9px;border-radius:5px;font-weight:550}
+
+  .role{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent-2);border-radius:12px;padding:28px 30px;box-shadow:0 1px 2px rgba(16,29,51,.04),0 8px 22px -14px rgba(16,29,51,.16)}
+  .role h3{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--accent);margin-bottom:4px;letter-spacing:-.012em}
+  .role .org{font-size:14.4px;color:var(--muted);margin-bottom:15px}
+  .role ul{list-style:none}
+  .role li{position:relative;padding-left:19px;margin-bottom:9px;font-size:15.1px;color:var(--ink-2)}
+  .role li::before{content:"";position:absolute;left:0;top:9px;width:6px;height:6px;border-radius:50%;background:var(--accent-2)}
+  .role li strong{color:var(--ink);font-weight:650}
+
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:21px}
+  .skillgroup h3{font-size:11.5px;font-weight:700;letter-spacing:.15em;color:var(--accent-2);margin-bottom:11px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+  .skillgroup p{font-size:14.3px;color:var(--ink-2)}
+
+  .tl{border-left:2px solid var(--bg-3);padding-left:24px;margin-left:6px}
+  .tl-item{position:relative;margin-bottom:24px}
+  .tl-item::before{content:"";position:absolute;left:-31px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--surface);border:2.5px solid var(--accent-2)}
+  .tl-item .yr{font-size:12.4px;font-weight:700;letter-spacing:.05em;color:var(--accent-2);text-transform:uppercase}
+  .tl-item h3{font-family:var(--serif);font-size:17.6px;font-weight:600;color:var(--accent);margin:3px 0 4px;line-height:1.28;letter-spacing:-.01em}
+  .tl-item .org{font-size:14.2px;color:var(--muted);margin-bottom:7px}
+  .tl-item p{font-size:14.6px;color:var(--ink-2)}
+  .tl-item p b{color:var(--ink);font-weight:650}
+  .edu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+  .edu-item{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent-2);border-radius:12px;padding:24px 26px;box-shadow:0 1px 2px rgba(16,29,51,.04),0 8px 22px -14px rgba(16,29,51,.16)}
+  .edu-item h3{font-family:var(--serif);font-size:18.5px;font-weight:600;color:var(--accent);margin-bottom:5px;letter-spacing:-.012em;line-height:1.3}
+  .edu-item .org{font-size:14.4px;color:var(--ink-2);margin-bottom:3px}
+  .edu-item .yr{font-size:12.4px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--accent-2);margin-bottom:10px}
+  .edu-item p{font-size:14.4px;color:var(--muted)}
+  .creds-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:22px}
+  .credgroup h3{font-size:11.5px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--accent-2);margin-bottom:12px;padding-bottom:9px;border-bottom:1px solid var(--line)}
+  .credgroup ul{list-style:none}
+  .credgroup li{position:relative;padding-left:16px;margin-bottom:8px;font-size:14.3px;color:var(--ink-2)}
+  .credgroup li::before{content:"";position:absolute;left:0;top:9px;width:4px;height:4px;border-radius:50%;background:var(--accent-2)}
+  .credgroup li b{color:var(--ink);font-weight:650}
+  .devbox{background:var(--surface);border:1px dashed #c2ceE0;border-radius:10px;padding:22px 25px}
+  .devbox h3{font-family:var(--serif);font-size:18px;font-weight:600;color:var(--accent);margin-bottom:11px;letter-spacing:-.012em}
+  .devbox p{font-size:14.6px;color:var(--ink-2);margin-bottom:9px}
+  .devbox p:last-child{margin-bottom:0}
+  .devbox b{color:var(--ink);font-weight:650}
+
+  .contact{background:var(--band);color:#fff;padding:52px 0;text-align:center}
+  .contact h2{color:#a9bfdf} .contact .h2sub{color:#fff;margin-bottom:11px}
+  .contact p{color:#cbd8ea;max-width:58ch;margin:0 auto 24px;font-size:16px}
+  .contact .cta{justify-content:center}
+  .btn-w{background:#fff;color:#27405a} .btn-w:hover{background:#e9eefa}
+  .btn-o{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)} .btn-o:hover{border-color:#fff}
+  footer{padding:26px 0;text-align:center;font-size:13px;color:var(--muted);background:var(--bg-2);border-top:1px solid var(--line)}
+  .pub{background:var(--surface);border:1px solid var(--line);border-radius:9px;padding:18px 22px;margin-bottom:13px;font-size:14.7px;color:var(--ink-2)}
+  .pub strong{color:var(--ink)}
+  .pub em{color:var(--muted)}
+  .pub ul{margin:10px 0 0 18px;padding:0}
+  .pub li{margin-bottom:6px}
+  .tl-item ul{margin:6px 0 8px 18px;padding:0;font-size:14.6px;color:var(--ink-2)}
+  .tl-item li{margin-bottom:5px}
+  .tl-item p.sk{font-size:13.5px;color:var(--muted);margin-top:4px}
+  .tl-item p.sk b{color:var(--ink-2)}
+  .role p.sk{font-size:13.6px;color:var(--muted);margin-top:12px}
+  .role p.sk b{color:var(--ink-2)}
+  @media print{nav,.cta,.contact .cta{display:none}body{font-size:11pt}section{padding:16px 0;break-inside:avoid}}
+
+  .wrap{padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+  nav{top:env(safe-area-inset-top,0px)}
+  body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+  section{scroll-margin-top:58px}
+  .btn{max-width:100%;overflow-wrap:anywhere}
+  .card ul.plain{list-style:disc;padding-left:18px;font-size:14.4px;color:var(--ink-2)}
+  .card ul.plain li{margin-bottom:6px}
+  .card,.grid>*{min-width:0}
+  a:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  @media(max-width:600px){section{padding:44px 0}header{padding:44px 0 38px}}
+  h2.h2sub{text-transform:none;letter-spacing:-.017em}
+  .contact h2.h2sub{color:#fff}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+  <div class="brand">Nidhi K. Patel, MPH</div>
+  <div class="navlinks"><a href="#work">Policy work</a><a href="#coursework">Coursework</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</div></nav>
+<header><div class="wrap">
+  <div class="eyebrow">Public Health Policy Analysis · Open to Relocation</div>
+  <h1>Nidhi Kirankumar Patel</h1>
+  <div class="creds">MBBS · MPH, Johns Hopkins · Certified in Public Health</div>
+  <p class="lede">Physician and <strong>Johns Hopkins MPH</strong> who has run national health programs at a government facility and taken policy analysis to <strong>Maryland state legislators</strong>. I bring field experience, evidence review and plain language to questions about what a policy will do for people's health.</p>
+  <div class="meta"><span class="chip">Presented to <b>Maryland legislators</b></span><span class="chip"><b>15,000+</b> catchment led</span><span class="chip"><b>PROSPERO</b> registered review</span><span class="chip"><b>R</b> · SQL · Tableau</span><span class="chip"><b>CPH</b></span></div>
+  <div class="cta"><a class="btn btn-p" href="#contact">Get in touch</a><a class="btn btn-s" href="#work">See the policy work</a></div>
+</div></header>
+<main>
+<section id="work"><div class="wrap"><h2 class="h2sub">Policy analysis, evidence and implementation</h2><div class="grid"><div class="card"><div class="num">Policy analysis · JHU practicum, 2025</div><h3>Youth social media use in Maryland</h3><p>Synthesized 10+ studies with CDC and U.S. Surgeon General data on behavioral risk factors of social media use among Maryland youth, then ranked three recommendations for the 2026 legislative session.</p><div class="result">Ranked on impact, feasibility and cost · presented to Maryland state legislators</div><div class="tags"><span class="tag-s">Policy analysis</span><span class="tag-s">Prioritization</span><span class="tag-s">Behavioral health</span><span class="tag-s">Legislative audience</span></div></div><div class="card"><div class="num">Program implementation · Government of Gujarat, 2023–2024</div><h3>National health programs at facility level</h3><p>As Medical Officer In-Charge, implemented non-communicable disease screening, leprosy case detection and maternal and child health programs, and coordinated the 2024 Chandipura virus outbreak response with district health authorities.</p><div class="result">15,000+ catchment · team of about 20 · TeCHO+, HMIS and IHIP-IDSP reporting · NQAS audits</div><div class="tags"><span class="tag-s">Implementation</span><span class="tag-s">Surveillance</span><span class="tag-s">Quality assurance</span><span class="tag-s">Government</span></div></div><div class="card"><div class="num">Global review · abstract</div><h3>Kidney disease of unknown cause: determinants and policy responses</h3><p>Reviewed the epidemiology of chronic kidney disease of unknown etiology in agricultural communities. Heat stress and repeated dehydration are the most consistent risk factors. Policy priorities are surveillance, standard diagnostics, safe water and occupational protection.</p><div class="result">Selected for the AAPIQLI Annual Biomedical Research Competition, November 22, 2026</div><div class="tags"><span class="tag-s">Global health</span><span class="tag-s">Occupational health</span><span class="tag-s">Policy responses</span></div></div><div class="card"><div class="num">Prevention framework · author</div><h3>Equity-focused substance use prevention</h3><p>Proposed a framework linking surveillance data, machine-learning risk stratification and tailored interventions such as digital nudges and community outreach, with attention to privacy, bias and equitable access.</p><div class="result">SAREP Annual Conference, Johns Hopkins, May 1, 2026</div><div class="tags"><span class="tag-s">Health equity</span><span class="tag-s">Digital nudges</span><span class="tag-s">AI ethics</span></div></div><div class="card"><div class="num">Health literacy project</div><h3>Materials people can understand and use</h3><p>Scanned a health literacy environment, tested readability, assessed website suitability, and designed and revised patient education materials from draft to final review.</p><div class="result">SMOG readability analysis · website suitability assessment · revised education materials</div><div class="tags"><span class="tag-s">Plain language</span><span class="tag-s">Health literacy</span><span class="tag-s">Material evaluation</span></div></div><div class="card"><div class="num">Systematic review · corresponding author</div><h3>AI-enhanced cancer screening pathways</h3><p>Co-designed the question, eligibility criteria and six-database search for a seven-author review of AI-assisted breast and cervical cancer screening, with a PROSPERO-registered protocol.</p><div class="result">161 full-text records · 22 studies · QUADAS-2 appraisal · submitted for publication</div><div class="tags"><span class="tag-s">Evidence synthesis</span><span class="tag-s">PRISMA 2020</span><span class="tag-s">Critical appraisal</span></div></div><div class="card"><div class="num">Research evidence · Johns Hopkins, 2025–2026</div><h3>Child nutrition, activity, sleep and cognition</h3><p>Screened 564 candidate variables to 418 for a secondary analysis of a prenatal micronutrient cohort in Nepal, and completed an MPH capstone evidence review on the pathways to child cognition.</p><div class="result">Capstone: 121 records screened · 8 studies across 9 countries · only 1 of 8 formally tested mediation</div><div class="tags"><span class="tag-s">Secondary data</span><span class="tag-s">R</span><span class="tag-s">Evidence gaps</span></div></div><div class="card"><div class="num">Concept · AI + Health Care Idea Tank</div><h3>LifeCourse AI: navigating public benefits</h3><p>Conceived a platform for health education and access to Medicaid, WIC and SNAP benefits, with personalization by life stage and a competitive analysis.</p><div class="result">Concept presented at the Johns Hopkins AI + Health Care Idea Tank</div><div class="tags"><span class="tag-s">Benefits access</span><span class="tag-s">Health equity</span><span class="tag-s">Product concept</span></div></div><div class="card"><div class="num">Budgets and funding</div><h3>Grants, budgets and costed proposals</h3><p>Managed a student research society budget as treasurer, drafted narrative for a Maryland Department of Commerce ExportMD grant application, and costed a child nutrition program proposal.</p><div class="result">ExportMD application selected and funded · nutrition model of $10 per child for six meals</div><div class="tags"><span class="tag-s">Grant writing</span><span class="tag-s">Budgeting</span><span class="tag-s">Cost analysis</span></div></div></div></div></section>
+<section id="coursework" class="alt"><div class="wrap"><h2 class="h2sub">Graduate coursework for policy work</h2><p class="intro">Johns Hopkins MPH coursework and foundation modules. Each card lists what was covered.</p><div class="grid"><div class="card"><h3>Health Impact Assessment</h3><ul class="plain"><li>Core steps and analytic methods for conducting an HIA</li><li>HIA within a Health in All Policies approach</li><li>How HIA differs from environmental impact assessment</li><li>U.S. and international cases, effects on decisions and health equity</li></ul></div><div class="card"><h3>Public Health Policy</h3><ul class="plain"><li>Key decision-makers and the politics of policy</li><li>Framing policy questions with evidence and ethics</li><li>Comparing options on cost, equity, cultural values and impact</li><li>Policy memo writing, advocacy and regulatory systems</li></ul></div><div class="card"><h3>Health Economics</h3><ul class="plain"><li>Resource allocation; government as payer and regulator</li><li>Asymmetric information and agency</li><li>Health insurance markets and competitive strategy</li><li>Health labor, innovation and technology markets</li></ul></div><div class="card"><h3>Behavioral Economics in Public Health</h3><ul class="plain"><li>Cognitive biases, social norms, trust and information environments</li><li>Nudges, framing, agency and incentives</li><li>Ethical intervention design in low- and high-income settings</li><li>Algorithms, AI decision support and social media</li></ul></div><div class="card"><h3>Health Literacy</h3><ul class="plain"><li>Measures of literacy, numeracy and health literacy</li><li>Attributes of health literate organizations</li><li>Designing and evaluating low-literacy print materials</li><li>Website suitability and spoken communication demands</li></ul></div><div class="card"><h3>Policy and Systems Foundations</h3><ul class="plain"><li>U.S. health care system</li><li>U.S. legal system, government structure and process</li><li>What makes a health system; equity in health systems</li><li>Health system models around the world</li></ul></div></div></div></section>
+<section id="experience"><div class="wrap"><h2 class="h2sub">Experience</h2><div class="tl"><div class="tl-item"><div class="yr">August 10, 2026 – Present</div><h3>Clinical Research Assistant II, Clinical Pharmacology</h3><div class="org">Johns Hopkins School of Medicine, Bigos Lab · Baltimore, MD</div><ul><li>Coordinate two NIH-funded human-subjects studies in pediatric ADHD and midlife schizophrenia under IRB protocols and ICH-GCP.</li><li>Wrote SOPs for both studies; moving data collection from paper to REDCap (in progress).</li><li>Co-author on three ASCPT 2027 abstracts.</li></ul></div><div class="tl-item"><div class="yr">August 10, 2026 – Present</div><h3>AI Systems &amp; Digital Strategy Associate (unpaid internship)</h3><div class="org">Royal Expression Travels LLC · Baltimore, MD</div><ul><li>Drafted narrative and supporting documents for the ExportMD application to the Maryland Department of Commerce; the company received the grant.</li><li>Research competitors and market trends; design AI-supported client intake workflows.</li></ul></div><div class="tl-item"><div class="yr">August 5, 2025 – May 15, 2026</div><h3>Research Assistant, Human Nutrition</h3><div class="org">Johns Hopkins Bloomberg School of Public Health</div><ul><li>Reviewed about 25 protocols and codebooks and narrowed 564 variables to 418 for secondary analysis in R.</li><li>Screened 121 records in Rayyan and Covidence for a PRISMA-guided review.</li></ul></div><div class="tl-item"><div class="yr">January 1, 2026 – April 30, 2026</div><h3>Teaching Assistant, Social &amp; Behavioral Determinants of Health</h3><div class="org">Johns Hopkins University, Krieger School of Arts &amp; Sciences</div><ul><li>Supported 75 undergraduates on health behavior theory, the social-ecological model and health disparities.</li></ul></div><div class="tl-item"><div class="yr">January 1, 2026 – February 28, 2026</div><h3>Course Assistant, Responsible Conduct of Research</h3><div class="org">Johns Hopkins University · Remote</div><ul><li>Supported about 130 graduate students on research integrity, conflicts of interest and human-subjects protections.</li></ul></div><div class="tl-item"><div class="yr">October 4, 2024 – June 22, 2025</div><h3>Junior Resident &amp; Tutor, Pharmacology</h3><div class="org">GMERS Medical College, Godhra · India</div><ul><li>Taught about 100 medical students; served on the adverse drug reaction monitoring committee.</li></ul></div><div class="tl-item"><div class="yr">August 11, 2024 – October 3, 2024</div><h3>Medical Officer</h3><div class="org">Bhagyoday General Hospital, Ghoghamba · India</div><ul><li>Provided outpatient, inpatient and emergency care and coordinated specialist referrals.</li></ul></div><div class="tl-item"><div class="yr">August 11, 2023 – August 10, 2024</div><h3>Medical Officer (In-Charge)</h3><div class="org">Family Referral Hospital &amp; Community Health Centre, Government of Gujarat</div><ul><li>Directed a team of about 20 serving a 15,000+ catchment and implemented national health programs.</li><li>Led NQAS quality audits and reported through three national systems.</li><li>Started a free adolescent clinic and led community health education.</li></ul></div><div class="tl-item"><div class="yr">April 11, 2022 – April 10, 2023</div><h3>Intern Doctor, 12-month rotating internship</h3><div class="org">Civil Hospital, Ahmedabad · India</div><ul><li>Rotations including community health at a 2,800+ bed government hospital.</li></ul></div></div></div></section>
+<section class="alt"><div class="wrap"><h2 class="h2sub">Leadership and volunteering</h2><div class="tl"><div class="tl-item"><div class="yr">October 4, 2026 – Present</div><h3>Zonal Growth Acceleration Specialist (Volunteer)</h3><div class="org">ISKCON</div><ul><li>Administrative coordination, digital outreach, a national conference and a growth-measurement dashboard.</li></ul></div><div class="tl-item"><div class="yr">August 10, 2026 – Present</div><h3>Volunteer, Fundraising &amp; Program Development</h3><div class="org">World Food Movement</div><ul><li>Wrote nutrition program, donor and online fundraising proposals with an Excel cost and nutrition analysis.</li></ul></div><div class="tl-item"><div class="yr">January 7, 2026 – May 15, 2026</div><h3>Treasurer</h3><div class="org">Society for Addiction Research, Education and Practice, Johns Hopkins</div><ul><li>Managed budget, reporting and grant compliance; co-planned the annual conference.</li></ul></div><div class="tl-item"><div class="yr">2026</div><h3>Volunteer</h3><div class="org">Opioid Industry Documents Archive, Johns Hopkins</div><ul><li>Joined community meetings and evaluated AI and NLP approaches to document analysis for policy and health equity research.</li></ul></div><div class="tl-item"><div class="yr">2021 – 2022</div><h3>COVID-19 Healthcare Volunteer</h3><div class="org">Civil Hospital, Ahmedabad</div><ul><li>Provided inpatient care through the COVID-19 surge and mucormycosis epidemic.</li></ul></div><div class="tl-item"><div class="yr">2018 – 2019</div><h3>Joint Secretary of Public Health, Gujarat</h3><div class="org">AIMSA</div><ul><li>Student leadership; also served on committees for a UNICEF-partnered PARVAH workshop and the SAIYAM HIV/AIDS awareness program.</li></ul></div></div></div></section>
+<section id="research"><div class="wrap"><h2 class="h2sub">Publications and presentations</h2>
+  <div class="pub"><strong>Patel N.K.</strong>, Zapadia V.K., Chauhan S.R., Rathod D.M., Patel K.R. Prevalence of overweight/obesity among novice female students of medical and paramedical colleges in Ahmedabad, India: a comparative study between 2011 and 2021. <em>International Journal of Scientific Research. 2023;12(3):85–87. DOI: 10.36106/ijsr/8018750.</em></div>
+  <div class="pub">Parekh D.V., Jani B.V., Dey R., Acharya A., Sardar S., Mandal S., <strong>Patel N.</strong> (corresponding author). Improving early detection and reducing overlooked cases in breast and cervical cancer: a systematic review of AI-enhanced screening pathways. <em>Submitted for publication.</em></div>
+  <div class="pub">Policy analysis on behavioral risk factors of social media use among Maryland youth. <em>Johns Hopkins practicum; presented to Maryland state legislators.</em></div>
+  <div class="pub">Chronic Kidney Disease of Unknown Etiology: A Global Review of Epidemiology, Determinants, and Policy Responses. <em>Selected for presentation, AAPIQLI Annual Biomedical Research Competition, November 22, 2026.</em></div>
+  <div class="pub"><strong>Patel N.K.</strong> From Surveillance to Behavior Change: An AI-Driven, Equity-Focused Public Health Framework for Substance Use Prevention. <em>SAREP Annual Conference, May 1, 2026.</em></div>
+  <div class="pub">Three ASCPT 2027 abstracts on methylphenidate in children with ADHD: declarative memory, working memory and response inhibition. <em>Co-author; submitted September 9, 2026.</em></div>
+  <div class="pub">In progress: book chapter on the role of government and community in snakebite management; research article on declarative memory in children with ADHD.</div>
+</div></section>
+<section class="alt"><div class="wrap"><h2 class="h2sub">Education</h2><div class="edu-grid">
+  <div class="edu-item"><h3>Master of Public Health</h3><div class="org">Johns Hopkins Bloomberg School of Public Health · Baltimore, MD</div><div class="yr">June 30, 2025 – May 15, 2026</div><p>Epidemiology, biostatistics, research design, implementation science, behavioral economics, budgeting and financial management, applied AI and digital health.</p></div>
+  <div class="edu-item"><h3>Bachelor of Medicine, Bachelor of Surgery (MBBS)</h3><div class="org">Byramjee Jeejeebhoy Medical College, Gujarat University · India</div><div class="yr">September 15, 2017 – April 10, 2023</div><p>WES-evaluated as equivalent to a U.S. M.D.; GPA 3.89.</p></div>
+</div></div></section>
+<section id="skills"><div class="wrap"><h2 class="h2sub">Skills and tools</h2><div class="skills"><div class="skillgroup"><h3>Policy analysis</h3><p>Policy analysis · options appraisal · impact, feasibility and cost prioritization · health equity · health impact assessment (coursework) · policy memo writing (coursework) · health economics · behavioral economics</p></div><div class="skillgroup"><h3>Research and evidence</h3><p>Systematic review (PRISMA 2020) · PROSPERO · QUADAS-2 · evidence synthesis · secondary data analysis · epidemiology · biostatistics · survey methods · implementation science</p></div><div class="skillgroup"><h3>Data and software</h3><p>R · SQL · Tableau · Excel (Power Query, PivotTables, VLOOKUP) · REDCap · Qualtrics · Epi Info · EpiData · Rayyan · Covidence · PubMed · Microsoft 365 · Google Workspace</p></div><div class="skillgroup"><h3>Programs and funding</h3><p>Program implementation and evaluation · quality improvement · disease surveillance · stakeholder coordination · budgeting · grant writing · team leadership</p></div><div class="skillgroup"><h3>Communication</h3><p>Plain language writing · SMOG readability · health education · legislative presentation · scientific writing · teaching</p></div><div class="skillgroup"><h3>Languages</h3><p>English (professional working) · Hindi (native or bilingual) · Gujarati (native or bilingual) · Urdu (basic)</p></div></div></div></section>
+<section class="alt"><div class="wrap"><h2 class="h2sub">Credentials</h2><div class="creds-grid"><div class="credgroup"><h3>Public health and research</h3><ul><li>Certified in Public Health (CPH), National Board of Public Health Examiners</li><li>Good Clinical Practice and ICH, Johns Hopkins</li><li>CITI Program human subjects research training</li><li>IHIP-IDSP disease surveillance training</li></ul></div><div class="credgroup"><h3>Management and technology</h3><ul><li>Project Management &amp; Planning Specialization, Johns Hopkins / Coursera</li><li>Advanced Project Management and Leadership, Johns Hopkins / Coursera</li><li>AI in Healthcare, Johns Hopkins Whiting School of Engineering</li></ul></div><div class="credgroup"><h3>Honors and registration</h3><ul><li>Selected for AAPIQLI Annual Biomedical Research Competition, 2026</li><li>Winner, Gujarat University Startup &amp; Entrepreneurship Council healthcare startup competition, 2021</li><li>Registered Medical Practitioner, Gujarat Medical Council</li></ul></div></div></div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap"><h2 class="h2sub">Open to public health policy analyst roles</h2>
+  <p>Based in Baltimore and open to relocation. Interested in policy analyst positions in government, research institutes, nonprofits and health systems.</p>
+  <div class="cta"><a class="btn btn-w" href="mailto:patelnidhikirankumar1@gmail.com">patelnidhikirankumar1@gmail.com</a><a class="btn btn-o" href="tel:+16149673027">(614) 967-3027</a><a class="btn btn-o" href="https://linkedin.com/in/patelnidhik14" target="_blank" rel="noopener">linkedin.com/in/patelnidhik14</a></div>
+</div></section>
+<footer><div class="wrap">© 2026 Nidhi Kirankumar Patel · MPH, CPH</div></footer>
+</body>
+</html>
